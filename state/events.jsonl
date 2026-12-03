@@ -71,9 +71,36 @@
 {"at":"2026-11-17T09:50:29Z","event":"first seen","ghsa_id":"GHSA-88rq-mq4v-frmm","id":164}
 {"at":"2026-11-17T09:50:29Z","event":"first seen","ghsa_id":"GHSA-cx24-f932-rr55","id":165}
 {"at":"2026-11-19T10:33:36Z","event":"in limbo -> reviewed","ghsa_id":"GHSA-5hrj-7fc3-cmx9","id":166}
+{"at":"2026-12-03T11:04:24Z","event":"in limbo -> reviewed","ghsa_id":"GHSA-37g9-w4hg-h9qr","id":167}
+{"at":"2026-12-03T11:04:24Z","event":"cites CVE-2026-140009 (was none)","ghsa_id":"GHSA-37g9-w4hg-h9qr","id":168}
+{"at":"2026-12-03T11:04:24Z","event":"in limbo -> reviewed","ghsa_id":"GHSA-3g5q-cfh2-cq67","id":169}
 {"at":"2026-11-17T09:50:29Z","event":"first seen","ghsa_id":"GHSA-mf72-w5mg-h2mg","id":16}
+{"at":"2026-12-03T11:04:24Z","event":"cites CVE-2026-133424 (was none)","ghsa_id":"GHSA-3r8g-cqwr-jr29","id":170}
+{"at":"2026-12-03T11:04:24Z","event":"cites CVE-2026-133422 (was none)","ghsa_id":"GHSA-49g6-96jj-f7r9","id":171}
+{"at":"2026-12-03T11:04:24Z","event":"in limbo -> reviewed","ghsa_id":"GHSA-4g68-3pwx-5vfj","id":172}
+{"at":"2026-12-03T11:04:24Z","event":"cites CVE-2026-130001 (was none)","ghsa_id":"GHSA-5hrj-7fc3-cmx9","id":173}
+{"at":"2026-12-03T11:04:24Z","event":"in limbo -> reviewed","ghsa_id":"GHSA-7qmq-8cc4-hxwg","id":174}
+{"at":"2026-12-03T11:04:24Z","event":"cites CVE-2026-133428 (was none)","ghsa_id":"GHSA-955g-x97g-8mcp","id":175}
+{"at":"2026-12-03T11:04:24Z","event":"new CVE from another CNA: CVE-2026-133309","ghsa_id":"GHSA-976x-prgx-qv35","id":176}
+{"at":"2026-12-03T11:04:24Z","event":"cites CVE-2026-133426 (was none)","ghsa_id":"GHSA-gj4f-r7mf-jjxh","id":177}
+{"at":"2026-12-03T11:04:24Z","event":"cites CVE-2026-133421 (was none)","ghsa_id":"GHSA-jfv7-ghgv-gx4x","id":178}
+{"at":"2026-12-03T11:04:24Z","event":"in limbo -> reviewed","ghsa_id":"GHSA-p3j5-5hrq-p75h","id":179}
 {"at":"2026-11-17T09:50:29Z","event":"first seen","ghsa_id":"GHSA-8xmc-886f-g496","id":17}
+{"at":"2026-12-03T11:04:24Z","event":"cites CVE-2026-140097 (was none)","ghsa_id":"GHSA-p4f5-76q4-ffq7","id":180}
+{"at":"2026-12-03T11:04:24Z","event":"in limbo -> reviewed","ghsa_id":"GHSA-p957-7v2w-g93g","id":181}
+{"at":"2026-12-03T11:04:24Z","event":"cites CVE-2026-133429 (was none)","ghsa_id":"GHSA-qpmf-fgh3-ff25","id":182}
+{"at":"2026-12-03T11:04:24Z","event":"in limbo -> reviewed","ghsa_id":"GHSA-qrcv-3558-gj4f","id":183}
+{"at":"2026-12-03T11:04:24Z","event":"cites CVE-2026-133276 (was none)","ghsa_id":"GHSA-r49w-vh47-r4hf","id":184}
+{"at":"2026-12-03T11:04:24Z","event":"in limbo -> reviewed","ghsa_id":"GHSA-r72h-j7qq-v6qg","id":185}
+{"at":"2026-12-03T11:04:24Z","event":"CVE-2026-110729 RESERVED -> PUBLISHED","ghsa_id":"GHSA-vvjm-vc27-799r","id":186}
+{"at":"2026-12-03T11:04:24Z","event":"first seen","ghsa_id":"GHSA-7qh9-r57w-m46c","id":187}
+{"at":"2026-12-03T11:04:24Z","event":"first seen","ghsa_id":"GHSA-hwjc-hcp6-3fhx","id":188}
+{"at":"2026-12-03T11:04:24Z","event":"first seen","ghsa_id":"GHSA-g36m-r6gw-cj73","id":189}
 {"at":"2026-11-17T09:50:29Z","event":"first seen","ghsa_id":"GHSA-65q4-982r-rm5c","id":18}
+{"at":"2026-12-03T11:04:24Z","event":"first seen","ghsa_id":"GHSA-mhj6-xc86-54m8","id":190}
+{"at":"2026-12-03T11:04:24Z","event":"first seen","ghsa_id":"GHSA-f7cc-57h7-qrcg","id":191}
+{"at":"2026-12-03T11:04:24Z","event":"first seen","ghsa_id":"GHSA-58mf-c3jj-277p","id":192}
+{"at":"2026-12-03T11:04:24Z","event":"first seen","ghsa_id":"GHSA-g36v-2xff-pv5m","id":193}
 {"at":"2026-11-17T09:50:29Z","event":"first seen","ghsa_id":"GHSA-p8x9-xrv7-3g8j","id":19}
 {"at":"2026-11-17T09:50:29Z","event":"first seen","ghsa_id":"GHSA-c9gr-gmg4-2vqv","id":1}
 {"at":"2026-11-17T09:50:29Z","event":"first seen","ghsa_id":"GHSA-2wxw-wgx7-4ffx","id":20}

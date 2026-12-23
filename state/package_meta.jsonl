@@ -1,6 +1,6 @@
-{"etag":"W/\"c1cfdbad5c1bae9de86262056ca24a63\"","key":"maven:com.fasterxml.jackson.core:jackson-annotations","updated":"2026-11-08T00:01:16Z"}
-{"etag":"W/\"a729f67a8038ac7ecfe7d6aa2e81c42c\"","key":"maven:com.fasterxml.jackson.core:jackson-core","updated":"2026-11-24T19:58:03Z"}
-{"etag":"W/\"778de099338b5c176b16b239341dd670\"","key":"maven:com.fasterxml.jackson.core:jackson-databind","updated":"2026-11-24T20:08:03Z"}
+{"etag":"W/\"6b611d9b08183b093528e5a5d2121372\"","key":"maven:com.fasterxml.jackson.core:jackson-annotations","updated":"2026-12-12T23:33:04Z"}
+{"etag":"W/\"8c23acbaf8eebbcc62c4b1c36ab6d058\"","key":"maven:com.fasterxml.jackson.core:jackson-core","updated":"2026-12-13T03:27:41Z"}
+{"etag":"W/\"9d77dbf0e1bfd35af5b1a7d117dcf551\"","key":"maven:com.fasterxml.jackson.core:jackson-databind","updated":"2026-12-13T03:52:44Z"}
 {"etag":"W/\"6dcd91dac88bb86b837b0ce4ae3df386\"","key":"maven:com.google.guava:failureaccess","updated":"2025-03-19T16:20:49Z"}
 {"etag":"W/\"33992c13336f5ef79fd144c5619c7df3\"","key":"maven:com.google.guava:guava","updated":"2026-11-02T18:07:48Z"}
 {"etag":"W/\"51204b66f2cd4bacb2358da1f52ad0e9\"","key":"maven:com.google.guava:guava-gwt","updated":"2026-11-02T18:07:46Z"}

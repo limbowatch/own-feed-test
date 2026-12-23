@@ -1,37 +1,56 @@
-{"cve_id":"CVE-2019-1010142","enriched":true,"fetched_at":"2026-12-03T11:01:17Z","status":"Modified"}
-{"cve_id":"CVE-2021-32638","enriched":true,"fetched_at":"2026-12-03T11:01:21Z","status":"Modified"}
-{"cve_id":"CVE-2022-34169","enriched":true,"fetched_at":"2026-12-03T11:01:30Z","status":"Modified"}
-{"cve_id":"CVE-2023-48230","enriched":true,"fetched_at":"2026-12-03T11:01:34Z","status":"Modified"}
-{"cve_id":"CVE-2026-110729","enriched":false,"fetched_at":"2026-12-03T11:01:41Z","status":"Received"}
-{"cve_id":"CVE-2026-110879","enriched":false,"fetched_at":"2026-12-03T11:01:48Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-110910","enriched":false,"fetched_at":"2026-12-03T11:01:54Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-116592","enriched":false,"fetched_at":"2026-12-03T11:02:00Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-116630","enriched":false,"fetched_at":"2026-12-03T11:02:07Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-120222","enriched":false,"fetched_at":"2026-12-03T11:02:14Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-120415","enriched":false,"fetched_at":"2026-12-03T11:02:20Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-120423","enriched":false,"fetched_at":"2026-12-03T11:02:27Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-120474","enriched":false,"fetched_at":"2026-12-03T11:02:33Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-133276","enriched":false,"fetched_at":"2026-12-03T11:02:40Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-133421","enriched":false,"fetched_at":"2026-12-03T11:02:46Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-133422","enriched":false,"fetched_at":"2026-12-03T11:02:52Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-133424","enriched":false,"fetched_at":"2026-12-03T11:02:59Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-133426","enriched":false,"fetched_at":"2026-12-03T11:03:06Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-133428","enriched":false,"fetched_at":"2026-12-03T11:03:12Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-133429","enriched":false,"fetched_at":"2026-12-03T11:03:19Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2019-1010142","enriched":true,"fetched_at":"2026-12-23T10:23:40Z","status":"Modified"}
+{"cve_id":"CVE-2021-32638","enriched":true,"fetched_at":"2026-12-23T10:23:47Z","status":"Modified"}
+{"cve_id":"CVE-2022-34169","enriched":true,"fetched_at":"2026-12-23T10:23:53Z","status":"Modified"}
+{"cve_id":"CVE-2023-48230","enriched":true,"fetched_at":"2026-12-23T10:24:00Z","status":"Modified"}
+{"cve_id":"CVE-2026-110729","enriched":false,"fetched_at":"2026-12-23T10:24:06Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-110879","enriched":false,"fetched_at":"2026-12-23T10:24:13Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-110910","enriched":false,"fetched_at":"2026-12-23T10:24:19Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-116592","enriched":false,"fetched_at":"2026-12-23T10:24:26Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-116630","enriched":false,"fetched_at":"2026-12-23T10:24:32Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-120222","enriched":false,"fetched_at":"2026-12-23T10:24:39Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-120415","enriched":false,"fetched_at":"2026-12-23T10:24:45Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-120423","enriched":false,"fetched_at":"2026-12-23T10:24:52Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-120474","enriched":false,"fetched_at":"2026-12-23T10:24:58Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-129981","enriched":true,"fetched_at":"2026-12-23T10:25:05Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-132045","enriched":true,"fetched_at":"2026-12-23T10:25:11Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-133276","enriched":false,"fetched_at":"2026-12-23T10:25:18Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-133421","enriched":false,"fetched_at":"2026-12-23T10:25:24Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-133422","enriched":false,"fetched_at":"2026-12-23T10:25:31Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-133424","enriched":false,"fetched_at":"2026-12-23T10:25:37Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-133426","enriched":false,"fetched_at":"2026-12-23T10:25:44Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-133428","enriched":false,"fetched_at":"2026-12-23T10:25:50Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-133429","enriched":false,"fetched_at":"2026-12-23T10:25:57Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-133890","enriched":true,"fetched_at":"2026-12-23T10:26:03Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-135194","enriched":true,"fetched_at":"2026-12-23T10:26:10Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-137980","enriched":true,"fetched_at":"2026-12-23T10:26:16Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-137987","enriched":true,"fetched_at":"2026-12-23T10:26:23Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-138000","enriched":true,"fetched_at":"2026-12-23T10:26:29Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-139823","enriched":true,"fetched_at":"2026-12-23T10:26:36Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-139829","enriched":true,"fetched_at":"2026-12-23T10:26:42Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-139839","enriched":true,"fetched_at":"2026-12-23T10:26:49Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-139849","enriched":true,"fetched_at":"2026-12-23T10:26:55Z","status":"Analyzed"}
 {"cve_id":"CVE-2026-140097","enriched":false,"fetched_at":"2026-12-03T11:03:25Z","status":"Received"}
+{"cve_id":"CVE-2026-141996","enriched":true,"fetched_at":"2026-12-23T10:27:02Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-141997","enriched":true,"fetched_at":"2026-12-23T10:27:08Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-142546","enriched":false,"fetched_at":"2026-12-23T10:27:15Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-142547","enriched":false,"fetched_at":"2026-12-23T10:27:21Z","status":"Deferred"}
+{"cve_id":"CVE-2026-142548","enriched":false,"fetched_at":"2026-12-23T10:27:28Z","status":"Awaiting Analysis"}
 {"cve_id":"CVE-2026-142591","enriched":false,"fetched_at":"2026-12-03T11:03:32Z","status":"Awaiting Analysis"}
 {"cve_id":"CVE-2026-142592","enriched":false,"fetched_at":"2026-12-03T11:03:38Z","status":"Awaiting Analysis"}
 {"cve_id":"CVE-2026-142593","enriched":false,"fetched_at":"2026-12-03T11:03:45Z","status":"Awaiting Analysis"}
-{"cve_id":"CVE-2026-58207","enriched":true,"fetched_at":"2026-12-03T11:03:51Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-144348","enriched":true,"fetched_at":"2026-12-23T10:27:34Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-145492","enriched":false,"fetched_at":"2026-12-23T10:28:00Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-150521","enriched":false,"fetched_at":"2026-12-23T10:28:00Z","status":"Awaiting Analysis"}
+{"cve_id":"CVE-2026-58207","enriched":true,"fetched_at":"2026-12-23T10:28:07Z","status":"Analyzed"}
 {"cve_id":"CVE-2026-58208","enriched":true,"fetched_at":"2026-11-17T09:49:17Z","status":"Analyzed"}
 {"cve_id":"CVE-2026-58209","enriched":true,"fetched_at":"2026-11-17T09:49:24Z","status":"Analyzed"}
 {"cve_id":"CVE-2026-58210","enriched":true,"fetched_at":"2026-11-17T09:49:30Z","status":"Analyzed"}
-{"cve_id":"CVE-2026-58211","enriched":true,"fetched_at":"2026-12-03T11:03:58Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-58211","enriched":true,"fetched_at":"2026-12-23T10:28:14Z","status":"Analyzed"}
 {"cve_id":"CVE-2026-58213","enriched":true,"fetched_at":"2026-11-17T09:49:43Z","status":"Analyzed"}
 {"cve_id":"CVE-2026-58214","enriched":true,"fetched_at":"2026-11-17T09:49:50Z","status":"Analyzed"}
 {"cve_id":"CVE-2026-58250","enriched":true,"fetched_at":"2026-11-17T09:50:01Z","status":"Analyzed"}
-{"cve_id":"CVE-2026-58251","enriched":true,"fetched_at":"2026-12-03T11:04:04Z","status":"Analyzed"}
-{"cve_id":"CVE-2026-58252","enriched":true,"fetched_at":"2026-12-03T11:04:11Z","status":"Analyzed"}
-{"cve_id":"CVE-2026-58253","enriched":true,"fetched_at":"2026-12-03T11:04:17Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-58251","enriched":true,"fetched_at":"2026-12-23T10:28:20Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-58252","enriched":true,"fetched_at":"2026-12-23T10:28:26Z","status":"Analyzed"}
+{"cve_id":"CVE-2026-58253","enriched":true,"fetched_at":"2026-12-23T10:28:33Z","status":"Analyzed"}
 {"cve_id":"CVE-2026-58254","enriched":true,"fetched_at":"2026-11-17T09:50:22Z","status":"Analyzed"}
-{"cve_id":"CVE-2026-68498","enriched":false,"fetched_at":"2026-12-03T11:04:24Z","status":"Deferred"}
+{"cve_id":"CVE-2026-68498","enriched":false,"fetched_at":"2026-12-23T10:28:40Z","status":"Deferred"}

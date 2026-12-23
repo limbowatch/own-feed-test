@@ -1,4 +1,5 @@
 {"checked_at":"2026-11-17T09:50:29Z","module":"github.com/andybalholm/brotli","path":"github.com/andybalholm/brotli"}
+{"checked_at":"2026-12-23T10:28:40Z","module":"github.com/gabriel-vasile/mimetype","path":"github.com/gabriel-vasile/mimetype"}
 {"checked_at":"2026-11-17T09:50:29Z","module":"github.com/go-chi/chi","path":"github.com/go-chi/chi"}
 {"checked_at":"2026-11-17T09:50:29Z","module":"github.com/go-chi/chi","path":"github.com/go-chi/chi/middleware"}
 {"checked_at":"2026-11-17T09:50:29Z","module":"github.com/go-chi/chi/v5","path":"github.com/go-chi/chi/v5"}
@@ -10,3 +11,6 @@
 {"checked_at":"2026-11-17T09:50:29Z","module":"github.com/nats-io/nats-server","path":"github.com/nats-io/nats-server"}
 {"checked_at":"2026-11-17T09:50:29Z","module":"github.com/nats-io/nats-server/v2","path":"github.com/nats-io/nats-server/v2"}
 {"checked_at":"2026-11-17T09:50:29Z","module":"github.com/pelletier/go-toml/v2","path":"github.com/pelletier/go-toml/v2"}
+{"checked_at":"2026-12-23T10:28:40Z","module":"github.com/ulikunitz/xz","path":"github.com/ulikunitz/xz"}
+{"checked_at":"2026-12-23T10:28:40Z","module":"github.com/ulikunitz/xz","path":"github.com/ulikunitz/xz/lzma"}
+{"checked_at":"2026-12-23T10:28:40Z","module":"google.golang.org/grpc","path":"google.golang.org/grpc"}

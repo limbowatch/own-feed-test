@@ -45,7 +45,9 @@ permissions:
   pages: write
 
 concurrency:
-  group: limbo-feed
+  # this test project only (the released file has `limbo-feed`): two runs stuck at GitHub since 2026-12-23 hold that
+  # group and can't be cancelled or deleted (F-272)
+  group: limbo-feed-2
   cancel-in-progress: false
 
 env:
